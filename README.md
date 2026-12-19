@@ -1,11 +1,11 @@
 # THIKANA – Find Your Perfect Place to Call Home
 ### Smart House Rental & Finder Platform
-**Course Project**: SE 206 – Software Engineering Lab / Project  
+**Course Project**: SE 206 – Software Requirement Analysis and Specification Sessional / Project  
 **Institution**: University of Frontier Technology, Bangladesh (UFTB)  
 **Academic Supervisor**: Md. Moshiur Rahman  
 **Authors & Presenting Students**:
 - **Raisa Tasmiha Anisa** – Student ID: `2403029`
-- **Irin Jahan Meem** – Student ID: `2403026`
+
 
 ---
 
@@ -302,7 +302,7 @@ Follow this 7-step guide to evaluate every major functionality of the applicatio
 
 ## 9. Academic Integrity & Project Details
 
-This software project has been conceived, designed, and implemented from scratch by **Raisa Tasmiha Anisa** and **Irin Jahan Meem** under the academic supervision of **Md. Moshiur Rahman** for course **SE 206 (Software Engineering Lab / Project)** at the **University of Frontier Technology, Bangladesh (UFTB)**.
+This software project has been conceived, designed, and implemented from scratch by **Raisa Tasmiha Anisa**  under the academic supervision of **Md. Moshiur Rahman** for course **SE 206 (Software Requirement Analysis and Specification Sessional)** at the **University of Frontier Technology, Bangladesh (UFTB)**.
 
 All code, architectural designs, database schemas, and documentation are strictly developed for academic evaluation and real-world deployment demonstration.
 
